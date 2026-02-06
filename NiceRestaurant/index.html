@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>CJ Cafe</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/icon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <i class="bi bi-fork-knife"></i>
+        <h1 class="sitename">CJ Cafe</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#book-a-table">Book a Table</a></li>
+          <li><a href="#chefs">Chefs</a></li>
+          <li><a href="#events">Events</a></li>
+          <li class="dropdown"><a href="#"><span>Services</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#">Corporate Events</a></li>
+              <li class="dropdown"><a href="#"><span>Social Events</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="#">Weddings & Engagement Parties</a></li>
+                  <li><a href="#">Proposals</a></li>
+                  <li><a href="#">Graduation Parties</a></li>
+                  <li><a href="#">Festive Holidays</a></li>
+                  <li><a href="#">Casual Meet-Ups</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Kids Events</a></li>
+              <li><a href="#">Private Gatherings</a></li>
+              <li><a href="#">Birthday Paries</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted d-none d-sm-block" href="#book-a-table">Book a Table</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container-fluid hero-container" data-aos="fade-up">
+        <div class="row g-0 align-items-center">
+          <div class="col-lg-6 content-col">
+            <div class="content-wrapper">
+              <div class="status-badge">Reservations Open</div>
+              <h2>Savor the Moment, One Bite at a Time</h2>
+              <p>Discover a journey of flavors at our exquisite restaurant. Immerse yourself in a delightful dining experience crafted with passion and precision.</p>
+
+              <div class="opening-hours" data-aos="fade-up" data-aos-delay="500">
+                <i class="bi bi-clock"></i>
+                <span>Open(Mon to Sat): 10am - 10pm <br> Open(Sunday): 12pm - 9pm</span>
+              </div>
+
+              <div class="btn-group">
+                <a href="#book-a-table" class="btn btn-book">Book a Table</a>
+                <a href="#menu" class="btn btn-menu">Explore Our Menu</a>
+              </div>
+
+              <div class="social-links">
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-twitter"></i></a>
+                <a href="#"><i class="bi bi-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 swiper-col">
+            <div class="swiper hero-swiper init-swiper" data-aos="zoom-out" data-aos-delay="100">
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 800,
+                  "autoplay": {
+                    "delay": 5000
+                  },
+                  "effect": "fade",
+                  "slidesPerView": 1,
+                  "navigation": {
+                    "nextEl": ".swiper-button-next",
+                    "prevEl": ".swiper-button-prev"
+                  }
+                }
+              </script>
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="img-container">
+                    <img src="in-images/person-CJ.png" alt="Restaurant Ambience">
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="img-container">
+                    <img src="in-images/cutlery-CJ.png" alt="Signature Dish">
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="img-container">
+                    <img src="in-images/serve-CJ.png" alt="Expert Chefs">
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="about-content">
+              <h3>Our Culinary Journey</h3>
+              <p class="fst-italic">Our journey begins in the sun-drenched Highlands, with hearty, earth-rooted staples like Mukimo—a comforting blend of mashed potatoes and local greens—and Githeri, reflecting generations of agricultural tradition. We then travel to the vibrant Coast, where the aromatic influence of centuries-old trade routes comes alive in Swahili Pilau and creamy Wali wa Nazi, infused with fresh coconut milk and hand-picked spices like cardamom and cloves. The journey culminates in the quintessential Kenyan social experience: Nyama Choma, perfectly grilled over open flames and served with a sharp, fresh Kachumbari. From the simplicity of a lakeside Tilapia feast to modern, gourmet reinterpretations of classic flavors, our menu invites you to explore the diverse landscapes of Kenya through every bite.</p>
+
+              <div class="chef-signature mt-4">
+                <div class="row align-items-center">
+                  <div class="col-auto">
+                    <img src="in-images/chef1-CJ.png" class="chef-avatar rounded-circle" alt="Chef Portrait">
+                  </div>
+                  <div class="col">
+                    <p class="chef-message mb-2">"Cooking is a language through which all the following properties may be expressed: harmony, creativity, happiness, beauty, poetry, complexity, magic, humor, provocation and culture."</p>
+                    <p class="chef-name">Executive Chef</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="300">
+            <div class="about-image-wrapper">
+              <img src="assets/img/restaurant/showcase-4.webp" class="img-fluid main-image shadow" alt="Restaurant Interior">
+              <img src="assets/img/restaurant/showcase-2.webp" class="img-fluid accent-image shadow" alt="Chef Preparing Food">
+              <span class="establishment-year d-flex align-items-center justify-content-center text-center">Est. 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-5 pt-4 features-section">
+          <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-award"></i>
+              </div>
+              <h4>Award Winning</h4>
+              <p>We stand as a proud award-winning destination that has redefined the Kenyan dining landscape.</p>
+              </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-egg-fried"></i>
+              </div>
+              <h4>Fresh Ingredients</h4>
+              <p>Recognized for our commitment to "farm-to-table" authenticity, we have been honored with accolades that celebrate our ability to elevate traditional flavors.</p>
+              </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-people"></i>
+              </div>
+              <h4>Expert Team</h4>
+              <p>Our kitchen is steered by a powerhouse team of award-winning chefs whose expertise bridges the gap between ancient Kenyan traditions and modern global techniques.</p>
+              </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="500">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-heart"></i>
+              </div>
+              <h4>Cooked with Love</h4>
+              <p>At the core of our kitchen is a philosophy that the most essential ingredient isn't found in a spice rack, but in the spirit of Mapenzi—the genuine love our chefs pour into every pot.</p>
+              </div>
+          </div>
+        </div>
+
+        <div class="row mt-3">
+          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="200">
+            <div class="stats-container">
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="2" data-purecounter-duration="0" class="purecounter">15</span>+</span>
+                <p class="stat-label">Years Experience</p>
+              </div>
+
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="5" data-purecounter-duration="0" class="purecounter">5</span></span>
+                <p class="stat-label">Expert Chefs</p>
+              </div>
+
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="5" data-purecounter-duration="0" class="purecounter">3</span></span>
+                <p class="stat-label">Culinary Awards</p>
+              </div>
+
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="14000" data-purecounter-duration="0" class="purecounter">15000</span>+</span>
+                <p class="stat-label">Happy Customers</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Menu</h2>
+        <p>Our menu is a vibrant tribute to the Spirit of Kenya, inviting you on a sensory safari through the country's most iconic landscapes.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <div class="menu-filters isotope-filters mb-5">
+            <ul>
+              <li data-filter="*" class="filter-active">All</li>
+              <li data-filter=".filter-breakfast">Breakfast</li>
+              <li data-filter=".filter-main">Main Courses</li>
+              <li data-filter=".filter-drinks">Drinks</li>
+            </ul>
+          </div>
+
+          <div class="menu-container isotope-container row gy-4">
+
+            <!-- Regular Menu Items -->
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="menu-item d-flex align-items-center gap-4">
+                <img src="in-images/ugalifish.png" alt="Ugali&Fish" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Tilapia Fish served with Ugali <span class="menu-tag">Lakeside Dish</span></h5>
+                  <p>Experience a taste of Kenyan comfort with our freshwater Tilapia, sourced directly from the waters of Lake Victoria. Our chefs prepare the fish to your liking—either deep-fried for a golden crunch or wet-fried in a rich gravy</p>
+                  <div class="price">Ksh. 1,200</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="in-images/chapaatinyama.png" alt="ChapoNyama" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>ChapoNyama Special<span class="menu-tag">Kenyan Cuisine</span></h5>
+                  <p>Indulge in a beloved Kenyan classic with our hand-stretched Chapatis, expertly pan-toasted until they achieve that perfect. These soft, buttery wraps are the ideal companion for our slow-simmered Beef Stew.</p>
+                  <div class="price">Ksh. 750</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="in-images/pilau.png" alt="Pilau" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Pilau <span class="menu-tag">Swahili Dish</span></h5>
+                  <p>Savour the exquisite complexity of our Swahili Pilau. The dish features premium long-grain rice toasted,simmered alongside tender slow-cooked beef or goat infused with a house-made Pilau Masala.</p>
+                  <div class="price">Ksh. 900</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-breakfast">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="in-images/breakfast.png" alt="Breakfast Course" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Breakfast Special <span class="menu-tag">Chef's Choice</span></h5>
+                  <p>Paired with farm-fresh eggs—prepared to your liking—and a generous serving of crispy roasted potatoes tossed in a light herb infusion, this meal offers the perfect balance of savory richness and crunch.</p>
+                  <div class="price">Ksh. 1,150</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-dessert">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="in-images/roastchicken.png" alt="Roast Chicken" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Roasted Chicken <span class="menu-tag">Western Kenya Dish</span></h5>
+                  <p>Savour the smoky, charred perfection of our Kuku Choma, a quintessential Kenyan delicacy that celebrates the art of open-fire grilling. Perfectly paired with a side of crispy chips or fluffy Ugali and a zesty serving of Kachumbari.</p>
+                  <div class="price">Ksh. 1,400</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="in-images/githeri.png" alt="Gittheri" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Githeri <span class="menu-tag">Mt. Kenyan Dish</span></h5>
+                  <p>Embracing earth-rooted flavors of the Central Highlands with Githeri, a Kenyan classic that defines the art of slow-cooking. We take a traditional blend of tender maize and protein-rich beans, simmering them to perfection</p>
+                  <div class="price">Ksh. 500</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="in-images/nyamachoma.png" alt="NyamaChoma" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>NyamaChoma <span class="menu-tag">Kenyan Dish</span></h5>
+                  <p>Nothing defines the Kenyan spirit like Nyama Choma. We select the finest goat or beef, seasoned simply with a touch of salt, then slow-grill it over a natural charcoal fire until it achieves a perfect, smoky char and succulent interior.</p>
+                  <div class="price">Ksh. 1,500</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-drinks">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="in-images/juices.png" alt="Drink" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Fresh Juice <span class="menu-tag">Non-Alcoholic</span></h5>
+                  <p>Quench your thirst with the vibrant, sun-drenched flavors of the tropics through our selection of 100% natural fresh juices. Sourced daily from local orchards, our fruits are cold-pressed to order. </p>
+                  <div class="price">Ksh. 200</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-5" data-aos="fade-up">
+          <a href="#" class="download-menu">
+            <i class="bi bi-file-earmark-pdf"></i> Download Full Menu
+          </a>
+        </div>
+
+        <!-- Chef's Specials -->
+        <div class="col-12 mt-5" data-aos="fade-up">
+          <div class="specials-badge">
+            <span><i class="bi bi-award"></i> Chef's Specials</span>
+          </div>
+          <div class="specials-container">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="menu-item special-item">
+                  <div class="menu-item-img">
+                    <img src="in-images/breakfast.png" alt="Special Breakfast" class="img-fluid">
+                    <div class="menu-item-badges">
+                      <span class="badge-special">Special</span>
+                      <span class="badge-breakfast">Breakfast</span>
+                    </div>
+                  </div>
+                  <div class="menu-item-content">
+                    <h4>Chef's Breakfast Special</h4>
+                    <p>Paired with farm-fresh eggs—prepared to your liking—and a generous serving of crispy roasted potatoes tossed in a light herb infusion, this meal offers the perfect balance of savory richness and crunch.</p>
+                    <div class="menu-item-price">Ksh. 1,150</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="menu-item special-item">
+                  <div class="menu-item-img">
+                    <img src="in-images/chipschicken.png" alt="kids" class="img-fluid">
+                    <div class="menu-item-badges">
+                      <span class="badge-special">Special</span>
+                      <span class="badge-kids">Kids</span>
+                    </div>
+                  </div>
+                  <div class="menu-item-content">
+                    <h4>Kids Chips&Chicken Special</h4>
+                    <p>Treat the little ones to our Kids’ Chips & Chicken Special. This playful platter features crispy chicken strips—lightly breaded and fried to a gentle crunch—paired with a generous helping of our perfectly fluffy, golden chips.</p>
+                    <div class="menu-item-price">Ksh. 1,100</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Menu Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Testimonials</h2>
+        <p>Our lovely customers wrote the testimonials below.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 1,
+                  "spaceBetween": 40
+                },
+                "1200": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 1
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                </div>
+                <p>
+                  "The best Nyama Choma I’ve had in Nairobi! The meat was perfectly tender with that authentic charcoal smoky flavor, and the Kachumbari was so fresh it tasted like it was picked minutes before. You can really tell the chefs cook with love here—it feels like a warm welcome home every time we walk through the doors."
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/img/person/person-m-9.webp" class="testimonial-img" alt="">
+                  <h3>David O.</h3>
+                  <h4>Food Critic</h4>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-full"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                </div>
+                <p>
+                  "Finally, a restaurant that treats Swahili Pilau like the art form it is. Each grain was perfectly spiced and separate, and the Tilapia was seasoned to perfection. The expert team in the kitchen clearly knows their craft, blending traditional Kenyan roots with a high-end dining feel. A true award-winning experience right in our backyard!"
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/img/person/person-f-5.webp" class="testimonial-img" alt="">
+                  <h3>Sara W.</h3>
+                  <h4>Food Enthusiast</h4>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  "I brought my international guests here to give them a real culinary journey of Kenya, and they were blown away. From the flaky Chapatis to the hearty Githeri, every dish told a story. The staff goes above and beyond, and the fresh passion juice was the perfect tropical topper. This place is a gem!"
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/img/person/person-f-12.webp" class="testimonial-img" alt="">
+                  <h3>Jena A.</h3>
+                  <h4>Store Owner</h4>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  "From the moment we arrived, the hospitality was unmatched. The Kuku Choma is easily the star of the menu—crispy, juicy, and full of flavor. It’s rare to find a spot that balances a professional, expert kitchen with such a cozy, 'home-cooked' soul. This is easily my new favorite weekend spot."
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/img/person/person-m-12.webp" class="testimonial-img" alt="">
+                  <h3>Matt B.</h3>
+                  <h4>Freelancer</h4>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  "As a busy dad, finding a place where my kids actually finish their food is a win. The Kids’ Chips & Chicken Special was a massive hit, and I got to enjoy the most incredible, slow-cooked Beef Stew. You can taste the quality of the farm-fresh ingredients in every bite. Highly recommend for any family outing!"
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/img/person/person-m-13.webp" class="testimonial-img" alt="">
+                  <h3>John L.</h3>
+                  <h4>CEO</h4>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Chefs Section -->
+    <section id="chefs" class="chefs section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Our Expert Chefs</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-5">
+            <div class="chef-highlight" data-aos="fade-right" data-aos-delay="200">
+              <figure class="chef-image">
+                <img src="in-images/chef1-CJ.png" class="img-fluid" alt="Executive Chef">
+              </figure>
+              <div class="chef-details">
+                <h3>Executive Chef</h3>
+                <h2>Gabriella Achieng</h2>
+                <div class="chef-awards">
+                  <span><i class="bi bi-star-fill"></i> Swahili Dishes Award</span>
+                </div>
+                <p>Leading our kitchen is a visionary Executive Chef whose culinary mastery is a tribute to the rich flavors of the 254. With over a decade of experience in both high-end Nairobi establishments and international luxury resorts, they blend a deep respect for ancestral Kenyan recipes with refined, modern techniques. A passionate advocate for farm-to-table dining, our Chef personally oversees the selection of every ingredient, from the prime cuts of grass-fed beef to the hand-ground Swahili spices. </p>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="team-container" data-aos="fade-left" data-aos-delay="300">
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <div class="chef-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="chef-img">
+                      <img src="in-images/chef4-CJ.png" class="img-fluid" alt="Chef Portrait">
+                      <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                      </div>
+                    </div>
+                    <div class="chef-info">
+                      <h4>Sophie Linder</h4>
+                      <p class="role">Executive Pastry Chef</p>
+                      <p class="details">Our Executive Pastry Chef blends world-class French techniques with aromatic Coastal spices, creating signature treats like Cardamom Mandazi and Passion Fruit Cheesecake that celebrate the vibrant, tropical sweetness of Kenya’s heritage.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="chef-card" data-aos="zoom-in" data-aos-delay="250">
+                    <div class="chef-img">
+                      <img src="in-images/chef2-CJ.png" class="img-fluid" alt="Chef Portrait">
+                      <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                      </div>
+                    </div>
+                    <div class="chef-info">
+                      <h4>Marcus Wafula</h4>
+                      <p class="role">Sous Chef</p>
+                      <p class="details">Our Sous Chef is the heartbeat of our kitchen, blending military-grade precision with a passion for local flavors. They ensure every Nyama Choma and stew meets our award-winning standards.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="chef-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="chef-img">
+                      <img src="in-images/chef3-CJ.png" class="img-fluid" alt="Chef Portrait">
+                      <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                      </div>
+                    </div>
+                    <div class="chef-info">
+                      <h4>Jonathan Peterson</h4>
+                      <p class="role">Head Bar Chef</p>
+                      <p class="details">Our Head Bar Chef crafts innovative, award-winning cocktails by infusing premium spirits with local botanicals. From ginger-spiced infusions to fresh tropical blends, they elevate every sip into a vibrant Kenyan celebration.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="chef-card" data-aos="zoom-in" data-aos-delay="350">
+                    <div class="chef-img">
+                      <img src="in-images/chef5-CJ.png" class="img-fluid" alt="Chef Portrait">
+                      <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                      </div>
+                    </div>
+                    <div class="chef-info">
+                      <h4>Isah Monalo</h4>
+                      <p class="role">Grill Master</p>
+                      <p class="details">Our Head Grill Chef is a master of the open flame, expertly searing prime cuts to smoky perfection. With a passion for authentic Nyama Choma, they deliver the ultimate Kenyan taste.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Chefs Section -->
+
+    <!-- Book A Table Section -->
+    <section id="book-a-table" class="book-a-table section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5 mb-5">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="reservation-info">
+              <div class="text-content">
+                <h3>Book Your Table</h3>
+
+                <div class="reservation-details mt-4">
+                  <div class="detail-item">
+                    <i class="bi bi-clock"></i>
+                    <div>
+                      <h5>Opening Hours</h5>
+                      <p>Monday - Saturday: 10:00 AM - 10:00 PM<br>
+                         Sunday: 12:00 PM - 9:00 PM</p>
+                    </div>
+                  </div>
+
+                  <div class="detail-item">
+                    <i class="bi bi-geo-alt"></i>
+                    <div>
+                      <h5>Location</h5>
+                      <p>Savannah Road, Donholm<br>
+                        Near Greenspan Shopping Mall</p>
+                    </div>
+                  </div>
+
+                  <div class="detail-item">
+                    <i class="bi bi-telephone"></i>
+                    <div>
+                      <h5>Call Us</h5>
+                      <p>+254 (0) 700 550 000</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="reservation-image">
+              <img src="assets/img/restaurant/showcase-7.webp" alt="Restaurant interior" class="img-fluid rounded">
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-12" data-aos="fade-up" data-aos-delay="400">
+            <div class="reservation-form-wrapper">
+              <div class="form-header">
+                <h3>Book A Table</h3>
+                <p>Please fill the form below to make a reservation</p>
+              </div>
+
+              <form action="forms/book-a-table.php" method="post" role="form" class="php-email-form mt-4">
+                <div class="row gy-4">
+                  <div class="col-lg-4 form-group">
+                    <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                  </div>
+                  <div class="col-lg-4 form-group">
+                    <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                  </div>
+                  <div class="col-lg-4 form-group">
+                    <input type="text" class="form-control" name="phone" placeholder="Your Phone" required="">
+                  </div>
+                  <div class="col-lg-4 form-group">
+                    <select name="people" class="form-select" required="">
+                      <option value="">Number of guests</option>
+                      <option value="1">1 Person</option>
+                      <option value="2">2 People</option>
+                      <option value="3">3 People</option>
+                      <option value="4">4 People</option>
+                      <option value="5">5 People</option>
+                      <option value="6">6+ People</option>
+                    </select>
+                  </div>
+                  <div class="col-lg-4 form-group">
+                    <input type="date" name="date" class="form-control" placeholder="Date" required="">
+                  </div>
+                  <div class="col-lg-4 form-group">
+                    <input type="time" class="form-control" name="time" id="time" placeholder="Time" required="">
+                  </div>
+
+                  <div class="form-group mt-4">
+                    <textarea class="form-control" name="message" rows="3" placeholder="Special Requests (Optional)"></textarea>
+                  </div>
+                </div>
+
+                <div class="my-3">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your booking request was sent. We will call back or send an Email to confirm your reservation. Thank you!</div>
+                </div>
+
+                <div class="text-center mt-4">
+                  <button type="submit" class="btn-book-table">Book Now</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Book A Table Section -->
+
+    <!-- Location Section -->
+    <section id="location" class="location section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Our Location</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="map-container">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d10992.585509220922!2d36.889001112698594!3d-1.2873304891997908!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2ske!4v1770291428305!5m2!1sen!2ske" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="info-container">
+              <div class="section-header">
+                <h2>Find Us</h2>
+                <p>Visit Us Today</p>
+              </div>
+
+              <div class="info-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="info-icon">
+                  <i class="bi bi-geo-alt"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Our Location</h3>
+                  <p>Savannah Road, Donholm <br>Near Greenspan Shopping Mall</p>
+                </div>
+              </div>
+
+              <div class="info-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="info-icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Reservations</h3>
+                  <p>+254 (0) 700 550 000</p>
+                  <p class="small-text">We recommend making reservations at least 48 hours in advance</p>
+                </div>
+              </div>
+
+              <div class="info-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="info-icon">
+                  <i class="bi bi-clock"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Hours</h3>
+                  <div class="hours-grid">
+                    <div class="day">Breakfast</div>
+                    <div class="time">10:00 AM - 11:30 AM</div>
+
+                    <div class="day">Monday - Saturday</div>
+                    <div class="time">10:00 AM - 10:00 PM</div>
+
+                    <div class="day">Sunday</div>
+                    <div class="time">12:00 PM - 9:00 PM</div>
+
+                    <div class="day">Brunch Hours</div>
+                    <div class="time">11:30 AM - 1:30 PM</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cta-wrapper" data-aos="fade-up" data-aos-delay="600">
+                <a href="#" class="btn-book">Make a Reservation</a>
+                <a href="#" class="btn-contact">Contact Us</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Location Section -->
+
+    <!-- Events Section -->
+    <section id="events" class="events section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="intro-text text-center mb-5" data-aos="fade-up" data-aos-delay="150">
+          <h2>Create Unforgettable Moments</h2>
+        </div>
+
+        <div class="event-types">
+          <div class="row">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="event-type-card">
+                <div class="icon-wrapper">
+                  <i class="bi bi-calendar-heart"></i>
+                </div>
+                <h3>Weddings &amp; Celebrations</h3>
+                <p>Celebrate your I Do’s with authentic Kenyan flair. We blend elegant decor with award-winning Nyama Choma and Swahili feasts, creating unforgettable milestones wrapped in our signature warm African hospitality</p>
+                <span class="capacity">Up to 150 guests</span>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+              <div class="event-type-card">
+                <div class="icon-wrapper">
+                  <i class="bi bi-building"></i>
+                </div>
+                <h3>Corporate Events</h3>
+                <p>Elevate your corporate gatherings with a blend of professional sophistication and authentic Kenyan flavors. From tailored buffets to seamless service, we provide the perfect setting for impactful networking and team celebrations.</p>
+                <span class="capacity">Up to 100 guests</span>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+              <div class="event-type-card">
+                <div class="icon-wrapper">
+                  <i class="bi bi-people"></i>
+                </div>
+                <h3>Private Gatherings</h3>
+                <p>Host your intimate celebrations in our exclusive private dining spaces. We pair bespoke menus with signature Kenyan hospitality, ensuring your birthdays or family reunions are private, vibrant, and utterly unforgettable.</p>
+                <span class="capacity">Up to 50 guests</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-showcase" data-aos="fade-up" data-aos-delay="150">
+          <div class="row g-3">
+            <div class="col-lg-8">
+              <div class="main-image" data-aos="zoom-in" data-aos-delay="200">
+                <img src="assets/img/restaurant/event-1.webp" alt="Event Space" class="img-fluid">
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="row g-3">
+                <div class="col-lg-12 col-md-6">
+                  <div class="gallery-item" data-aos="zoom-in" data-aos-delay="250">
+                    <img src="assets/img/restaurant/event-5.webp" alt="Event" class="img-fluid">
+                  </div>
+                </div>
+                <div class="col-lg-12 col-md-6">
+                  <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="assets/img/restaurant/event-7.webp" alt="Event" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="event-cta" data-aos="fade-up" data-aos-delay="200">
+          <div class="row align-items-center">
+            <div class="col-lg-8">
+              <h3>Ready to plan your special event?</h3>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="#" class="btn-reserve">Reserve Venue</a>
+            </div>
+          </div>
+        </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Events Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- Contact Info Boxes -->
+        <div class="row gy-4 mb-5">
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="contact-info-box">
+              <div class="icon-box">
+                <i class="bi bi-geo-alt"></i>
+              </div>
+              <div class="info-content">
+                <h4>Our Address</h4>
+                <p>P.O BOX 7654-00204</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="contact-info-box">
+              <div class="icon-box">
+                <i class="bi bi-envelope"></i>
+              </div>
+              <div class="info-content">
+                <h4>Email Address</h4>
+                <p>cjcafe@egmail.com</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="contact-info-box">
+              <div class="icon-box">
+                <i class="bi bi-headset"></i>
+              </div>
+              <div class="info-content">
+                <h4>Hours of Operation</h4>
+                <p>Monday - Saturday: 10 AM - 10 PM</p>
+                <p>Sunday: 12 PM - 9 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Google Maps (Full Width) -->
+      <div class="map-section" data-aos="fade-up" data-aos-delay="200">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d10992.585509220922!2d36.889001112698594!3d-1.2873304891997908!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2ske!4v1770291428305!5m2!1sen!2ske" width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+      <!-- Contact Form Section (Overlapping) -->
+      <div class="container form-container-overlap">
+        <div class="row justify-content-center" data-aos="fade-up" data-aos-delay="300">
+          <div class="col-lg-10">
+            <div class="contact-form-wrapper">
+              <h2 class="text-center mb-4">Get in Touch</h2>
+
+              <form action="forms/contact.php" method="post" class="php-email-form">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <div class="input-with-icon">
+                        <i class="bi bi-person"></i>
+                        <input type="text" class="form-control" name="name" placeholder="First Name" required="">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <div class="input-with-icon">
+                        <i class="bi bi-envelope"></i>
+                        <input type="email" class="form-control" name="email" placeholder="Email Address" required="">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-12">
+                    <div class="form-group">
+                      <div class="input-with-icon">
+                        <i class="bi bi-text-left"></i>
+                        <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-group">
+                      <div class="input-with-icon">
+                        <i class="bi bi-chat-dots message-icon"></i>
+                        <textarea class="form-control" name="message" placeholder="Write Message..." style="height: 180px" required=""></textarea>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="loading">Loading</div>
+                    <div class="error-message"></div>
+                    <div class="sent-message">Your message has been sent. Thank you!</div>
+                  </div>
+
+                  <div class="col-12 text-center">
+                    <button type="submit" class="btn btn-primary btn-submit">SEND MESSAGE</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-5 col-md-12 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">CJ Cafe</span>
+          </a>
+          <p>Authentically Kenyan, Exceptionally Yours</p>
+             <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">Corporate Events</a></li>
+            <li><a href="#">Birthday Parties</a></li>
+            <li><a href="#">Kids Events</a></li>
+            <li><a href="#">Private Gatherings</a></li>
+            <li><a href="#">Weddings & Social Events</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+          <h4>Contact Us</h4>
+          <p>Savannah Road, Donholm</p>
+          <p>Nairobi City County</p>
+          <p>Kenya</p>
+          <p class="mt-4"><strong>Phone:</strong> <span>+254 (0) 700 550 000</span></p>
+          <p><strong>Email:</strong> <span>cjcafe@gmail.com</span></p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">CJ Cafe</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+       Designed by <a href="https://bootstrapmade.com/">Joy Bett</a> | <a href="https://bootstrapmade.com/tools/">gilajb</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
